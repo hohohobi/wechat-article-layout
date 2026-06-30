@@ -1,0 +1,4 @@
+interface:
+  display_name: "WeChat Article Layout"
+  short_description: "Generate paste-safe WeChat public account layouts"
+  default_prompt: "Use $wechat-article-layout to turn this draft into a paste-safe WeChat article HTML layout."
